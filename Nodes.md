@@ -130,7 +130,6 @@ Os títulos abrem as pastas no GitHub. No Obsidian, use os links das notas. A ma
 ### [Anexos](./Anexos/)
 
 - [[Anexos/Roadmap StatusEffectController TurnBased|Roadmap StatusEffectController TurnBased]]
-- [[Anexos/Roadmap StatusEffectController TurnBased 1|Roadmap StatusEffectController TurnBased 1]] · cópia idêntica ao roadmap acima
 
 ### [Excalidraw](./Excalidraw/)
 
