@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"0000000000000008","type":"text","x":255,"y":1020,"width":420,"height":260,"color":"4","text":"## Sistema de imunidades\n\n[[Mecanicas/Immunity System — Design Log|Design Log v0.56]] · Implementação pendente\n\nQuando remover efeitos de status e quando suspender passivas."},
+		{"id":"0000000000000000","type":"text","x":0,"y":0,"width":420,"height":260,"color":"3","text":"## Harvest of Shadows\n\n[[Nodes|Índice de documentos e pastas]]\n\n[[GDD/GDD|GDD]] · [[Roteiro/Roteiro|Roteiro]] (em branco)"},
+		{"id":"0000000000000001","type":"text","x":-510,"y":0,"width":420,"height":260,"color":"6","text":"## Mansão Driftwood\n\n[[História|História da expedição e da escavação]]\n\n[[Bestiario/Bestiario|Bestiário]] · [[Bestiario/Chefes/Chefes|Chefes]] · [[Bestiario/Monstros Comuns/Monstros Comuns|Monstros Comuns]]"},
+		{"id":"0000000000000002","type":"text","x":-510,"y":340,"width":420,"height":260,"color":"6","text":"## Arte e interface\n\n[[Artes/Artes|Artes]] · [[Artes/Assets/Assets|Assets]] · [[Artes/Assets/Menus/Menus|Menus]]\n\n[[Artes/Assets/Personagens/Personagens|Personagens]] · [[Artes/Assets/NPCs/NPCs|NPCs]] · [[Artes/Assets/Cenários/Cenários|Cenários]]\n\nLivro de magias · [[Artes/Assets/SpellBook/Spellbook1.png|Estudo 1]] · [[Artes/Assets/SpellBook/Spellbook2.png|Estudo 2]]"},
+		{"id":"0000000000000003","type":"text","x":0,"y":340,"width":420,"height":260,"color":"4","text":"## Combate por turnos\n\n[[Mecanicas/Mecanicas|Mecânicas]] · [[Mecanicas/Combate por turnos/Combate por turnos|Combate por turnos]]\n\n[[Mecanicas/Combate por turnos/Rascunho|Objeto Combat na biblioteca]]\n\n[[Codigo/Integração Turnbase e Real time/Fluxo|Transição entre exploração e combate]]"},
+		{"id":"0000000000000004","type":"text","x":0,"y":680,"width":420,"height":260,"color":"4","text":"## Magias e efeitos\n\n[[Spells/Spells|Catálogo de magias]]\n\n[[StatusEffectInteractionTable/StatusEffectInteractionTable|Tabela de efeitos de status]]\n\n[[Anexos/Roadmap StatusEffectController TurnBased|Roadmap do controlador por turnos]]"},
+		{"id":"0000000000000005","type":"text","x":510,"y":0,"width":420,"height":260,"color":"5","text":"## Reuniões\n\n[[Notes/Notes|Histórico de reuniões]]\n\n[[Notes/Novembro 2025/Anotações 05-11-2025|Anotações 05-11-2025]]\n\n[[Notes/Novembro 2025/Notas 10-11-2025|CombatModifierHub · 10/11/2025]]"},
+		{"id":"0000000000000006","type":"text","x":510,"y":340,"width":420,"height":260,"color":"5","text":"## Integração\n\n[[Codigo/Codigo|Código]] · [[Codigo/Links|Links]]\n\n[[Codigo/Integração Turnbase e Real time/Fluxo|Fluxo]] · [[Codigo/Integração Turnbase e Real time/Anotações rápidas|Anotações rápidas]]\n\n[[Codigo/Integração Turnbase e Real time/Limpeza de Código|Limpeza de Código]]"},
+		{"id":"0000000000000007","type":"text","x":510,"y":680,"width":420,"height":260,"color":"5","text":"## Classes de combate\n\n[[Diagrama de Classes/Diagrama de Classes|Diagrama geral]]\n\n[[Diagrama de Classes/Characters|Characters]] · [[Diagrama de Classes/Data|Data]]\n\n[[Diagrama de Classes/Combat Modifiers|Combat Modifiers]] · [[Diagrama de Classes/Effects|Effects]]"}
+	],
+	"edges":[
+		{"id":"0000000000000072","fromNode":"0000000000000004","toNode":"0000000000000008","fromSide":"bottom","toSide":"top"},
+		{"id":"0000000000000075","fromNode":"0000000000000007","toNode":"0000000000000008","fromSide":"bottom","toSide":"top"},
+		{"id":"0000000000000064","fromNode":"0000000000000000","toNode":"0000000000000001","fromSide":"left","toSide":"right"},
+		{"id":"0000000000000065","fromNode":"0000000000000000","toNode":"0000000000000005","fromSide":"right","toSide":"left"},
+		{"id":"0000000000000066","fromNode":"0000000000000001","toNode":"0000000000000002","fromSide":"bottom","toSide":"top"},
+		{"id":"0000000000000067","fromNode":"0000000000000000","toNode":"0000000000000003","fromSide":"bottom","toSide":"top"},
+		{"id":"0000000000000068","fromNode":"0000000000000003","toNode":"0000000000000004","fromSide":"bottom","toSide":"top"},
+		{"id":"0000000000000069","fromNode":"0000000000000005","toNode":"0000000000000006","fromSide":"bottom","toSide":"top"},
+		{"id":"000000000000006a","fromNode":"0000000000000006","toNode":"0000000000000007","fromSide":"bottom","toSide":"top"},
+		{"id":"000000000000006b","fromNode":"0000000000000003","toNode":"0000000000000006","fromSide":"right","toSide":"left"},
+		{"id":"000000000000006c","fromNode":"0000000000000004","toNode":"0000000000000007","fromSide":"right","toSide":"left"}
+	]
+}
